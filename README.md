@@ -1,7 +1,7 @@
 # WESTERN GOVERNORS UNIVERSITY 
 ## D287 – JAVA FRAMEWORKS
 C.  Customize the HTML user interface for your customer’s application. The user interface should include the shop name, the product names, and the names of the parts.
-- *Changes to **mainscreen.html:** line 14 (title change), lines 15-23 (added CSS styling), line 28 (name change), lines 30 & 62 (products and parts name change).*
+- *Changes to **mainscreen.html:** line 14 (title change), lines 15-23 (added CSS styling), line 28 (name change), lines 30 & 62 (products and parts name change)*
 
 Note: Do not remove any elements that were included in the screen. You may add any additional elements you would like or any images, colors, and styles, although it is not required.
 

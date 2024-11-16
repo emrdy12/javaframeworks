@@ -38,34 +38,76 @@ public class BootStrapData implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
+       if (outsourcedPartRepository.count() == 0) {
 
-       /*
-        OutsourcedPart o= new OutsourcedPart();
-        o.setCompanyName("Western Governors University");
-        o.setName("out test");
-        o.setInv(5);
-        o.setPrice(20.0);
-        o.setId(100L);
-        outsourcedPartRepository.save(o);
-        OutsourcedPart thePart=null;
-        List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
-        for(OutsourcedPart part:outsourcedParts){
-            if(part.getName().equals("out test"))thePart=part;
-        }
+           OutsourcedPart o1 = new OutsourcedPart();
+           o1.setCompanyName("Wax Inc");
+           o1.setName("Soy Wax");
+           o1.setInv(45);
+           o1.setPrice(15.0);
+           o1.setId(101);
+           outsourcedPartRepository.save(o1);
 
-        System.out.println(thePart.getCompanyName());
-        */
-        List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
-        for(OutsourcedPart part:outsourcedParts){
-            System.out.println(part.getName()+" "+part.getCompanyName());
-        }
+           System.out.println(o1.getCompanyName());
 
-        /*
-        Product bicycle= new Product("bicycle",100.0,15);
-        Product unicycle= new Product("unicycle",100.0,15);
-        productRepository.save(bicycle);
-        productRepository.save(unicycle);
-        */
+           OutsourcedPart o2 = new OutsourcedPart();
+           o2.setCompanyName("Wicks Inc");
+           o2.setName("Wood Wick");
+           o2.setInv(90);
+           o2.setPrice(5.0);
+           o2.setId(102);
+           outsourcedPartRepository.save(o2);
+
+           System.out.println(o2.getCompanyName());
+
+           OutsourcedPart o3 = new OutsourcedPart();
+           o3.setCompanyName("Essential Oils Company");
+           o3.setName("Fragrance");
+           o3.setInv(50);
+           o3.setPrice(7.0);
+           o3.setId(103);
+           outsourcedPartRepository.save(o3);
+
+           System.out.println(o3.getCompanyName());
+
+           OutsourcedPart o4 = new OutsourcedPart();
+           o4.setCompanyName("Glassmiths");
+           o4.setName("Small Jar");
+           o4.setInv(75);
+           o4.setPrice(8.0);
+           o4.setId(104);
+           outsourcedPartRepository.save(o4);
+
+           System.out.println(o4.getCompanyName());
+
+           OutsourcedPart o5 = new OutsourcedPart();
+           o5.setCompanyName("Colors and More");
+           o5.setName("Dye");
+           o5.setInv(40);
+           o5.setPrice(3.0);
+           o5.setId(105);
+           outsourcedPartRepository.save(o5);
+
+           System.out.println(o5.getCompanyName());
+
+           List<OutsourcedPart> outsourcedParts = (List<OutsourcedPart>) outsourcedPartRepository.findAll();
+           for (OutsourcedPart part : outsourcedParts) {
+               System.out.println(part.getName() + " " + part.getCompanyName());
+           }
+
+           Product candle_making = new Product("Candle Making Kit", 50.0, 20);
+           Product candle_decorating = new Product("Candle Decorating Kit", 40.0, 20);
+           Product scented_candle = new Product("Scented Candle", 15.0, 50);
+           Product decorative_candle = new Product("Decorative Candle", 10.0, 50);
+           Product birthday_candle = new Product("Birthday Candle", 5.0, 100);
+
+
+           productRepository.save(candle_making);
+           productRepository.save(candle_decorating);
+           productRepository.save(scented_candle);
+           productRepository.save(decorative_candle);
+           productRepository.save(birthday_candle);
+       }
 
         System.out.println("Started in Bootstrap");
         System.out.println("Number of Products"+productRepository.count());

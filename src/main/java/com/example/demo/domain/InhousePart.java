@@ -15,6 +15,8 @@ public class InhousePart extends Part{
     int partId;
 
     public InhousePart() {
+        this.minInv = 0;
+        this.maxInv = 250;
     }
 
     public int getPartId() {

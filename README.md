@@ -32,7 +32,21 @@ G.  Modify the parts to track maximum and minimum inventory by doing the followi
 *  Modify the sample inventory to include the maximum and minimum fields.
 *  Add to the InhousePartForm and OutsourcedPartForm forms additional text inputs for the inventory so the user can set the maximum and minimum values.
 *  Rename the file the persistent storage is saved to.
-*  Modify the code to enforce that the inventory is between or at the minimum and maximum value.
+*  Modify the code to enforce that the inventory is between or at the minimum and maximum value. <br><br>
+
+- *Changes to **Part.java:** lines 33-38 (set min/max inventory limits),
+                            lines 104-118 (added getters & setters for new fields),
+                            lines 49 - 54 (updated constructors for new fields)*
+- *Changes to **BootStrapData.java:** lines 49-50, 61-62, 73-74, 85-86, 97-98 (updated sample inventory min & max)*
+- *Changes to **InhousePart.java & OutsourcedPart.java:** lines 18-19 (added values for min & max inventory)*
+- *Changes to **mainscreen.html:** lines 48-49 (added table columns for fields), lines 58-59 (added table rows for fields)*
+- *Changes to **InhousePartForm.html:** lines 24-28 (added min & max inventory fields for user entry)*
+- *Changes to **OutsourcedPartForm.html:** lines 25-29 (added min & max inventory fields for user entry)*
+- *Changes to **application.properties** line 6 (renamed database)*
+- *Changes to **Part.java:** lines 137-142 (created validateLimits() method)*
+- *Changes to **PartServiceImpl.java:** line 59 (call validateLimits() method)*
+- *Changes to **InhousePartServiceImpl.java:** line 54 (call validateLimits() method)*
+- *Changes to **OutsourcedPartServiceImpl.java:** line 52 (call validateLimits() method)*
 
 
 H.  Add validation for between or at the maximum and minimum fields. The validation must include the following:

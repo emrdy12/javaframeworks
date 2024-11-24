@@ -46,6 +46,8 @@ public class BootStrapData implements CommandLineRunner {
            o1.setInv(45);
            o1.setPrice(15.0);
            o1.setId(101);
+           o1.setMinInv(0);
+           o1.setMaxInv(250);
            outsourcedPartRepository.save(o1);
 
            System.out.println(o1.getCompanyName());
@@ -56,6 +58,8 @@ public class BootStrapData implements CommandLineRunner {
            o2.setInv(90);
            o2.setPrice(5.0);
            o2.setId(102);
+           o2.setMinInv(0);
+           o2.setMaxInv(250);
            outsourcedPartRepository.save(o2);
 
            System.out.println(o2.getCompanyName());
@@ -66,6 +70,8 @@ public class BootStrapData implements CommandLineRunner {
            o3.setInv(50);
            o3.setPrice(7.0);
            o3.setId(103);
+           o3.setMinInv(0);
+           o3.setMaxInv(250);
            outsourcedPartRepository.save(o3);
 
            System.out.println(o3.getCompanyName());
@@ -76,6 +82,8 @@ public class BootStrapData implements CommandLineRunner {
            o4.setInv(75);
            o4.setPrice(8.0);
            o4.setId(104);
+           o4.setMinInv(0);
+           o4.setMaxInv(250);
            outsourcedPartRepository.save(o4);
 
            System.out.println(o4.getCompanyName());
@@ -86,6 +94,8 @@ public class BootStrapData implements CommandLineRunner {
            o5.setInv(40);
            o5.setPrice(3.0);
            o5.setId(105);
+           o5.setMinInv(0);
+           o5.setMaxInv(250);
            outsourcedPartRepository.save(o5);
 
            System.out.println(o5.getCompanyName());

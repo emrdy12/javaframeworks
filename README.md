@@ -59,7 +59,8 @@ H.  Add validation for between or at the maximum and minimum fields. The validat
 - *Changes to **EnufPartsValidator.java:** lines 36-41 (added validation for part inventory during product update)*
 
 
-I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
+I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package. 
+- *Changes made to **PartTest.java:** lines 160-194 (added getMinInv, setMinInv, getMaxInv, and setMaxInv test methods)*
 
 
 J.  Remove the class files for any unused validators in order to clean your code.
